@@ -23,7 +23,7 @@ fi
 # Copy files.
 for PGVER in ${PGVERS[@]//.}; do
 	echo "Processing test/$PGVER"
-	rsync -a --delete --include='*.out' --exclude='*' $EMAJ_DIR/test/$PGVER/expected/ $EMAJ_DIR/test/$PGVER/expected/
+	rsync -a --delete --include='*.out' --exclude='*' $EMAJ_DIR/test/$PGVER/results/ $EMAJ_DIR/test/$PGVER/expected/
 done
 
 echo ".out files successfully copied from 'results' to 'expected' directories"
